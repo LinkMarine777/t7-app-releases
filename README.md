@@ -2,7 +2,7 @@
 
 The Terminal 7 app's builds, and nothing else (the code is private).
 
-**Download: [terminal7-0.4.2.apk](https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.2.apk)**
+**Download: [terminal7-0.4.3.apk](https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.3.apk)**
 
 Open it on an Android phone, allow your browser to install apps if it asks, and install. It sits beside the Seeker hackathon app;
 it doesn't replace it.
@@ -10,6 +10,7 @@ it doesn't replace it.
 - **Paper | Real** on Buy / Sell. Paper: the 100 SOL practice wallet with leverage, range and bots. Real: a Jupiter swap with
   Terminal 7's 0.5% fee, signed by your own wallet app. Terminal 7 never holds your keys.
 - Skin and theme dropdowns in the menu (Look).
+- 0.4.3: a new coin header (pair, launchpad / issuer, reward kind, links, chips, eight numbers), paper leverage on any coin, similar coins + holders also hold, a calmer seven-step intro.
 - 0.4.2: every page of terminal7.xyz as a native screen: Home, Trending, Launches, the brain, Leaderboard, Watchlist, News, Alerts,
   Forum, profiles, Account and stock pages, with the site's bottom bar and menu, and a guided tour. The app tells you when a new
   version is out (the banner at the top, with what changed).

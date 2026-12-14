@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "version": "0.4.2",
-  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.2.apk",
-  "notes": "Your wallet opens full screen like the site's: a Real | Paper switch, your balance with its chart, holdings, inbox, tips and referrals. The tour shows live prices and real logos, moves quicker, and the gecko says what it taps. The site's T7 logo with the live dot on its corner, and a smoother coin banner."
+  "versionCode": 7,
+  "version": "0.4.3",
+  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.3.apk",
+  "notes": "A new coin header: the pair after the ticker, where it launched (or its issuer), the reward kind, its links, 5m / 1h / 6h / 24h chips and eight numbers (tap the pair to open it). Paper leverage on any coin. Similar coins and what holders also hold under every coin page. Home tiles two to a row. A new, calmer intro: seven steps, a small light guides you on the T7 skin, the gecko on the gecko skin."
 }
