@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "version": "0.4.1",
-  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.1.apk",
-  "notes": "A gecko walks you through the tour now. The update banner goes away once you've updated. Bitcoin, Nvidia and every other asset with several versions on Solana open as one page (search, or the line under a coin's numbers). The launches icon is the vial again, and the row of section buttons at the top is gone: the bar at the bottom has them."
+  "versionCode": 6,
+  "version": "0.4.2",
+  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.2.apk",
+  "notes": "Your wallet opens full screen like the site's: a Real | Paper switch, your balance with its chart, holdings, inbox, tips and referrals. The tour shows live prices and real logos, moves quicker, and the gecko says what it taps. The site's T7 logo with the live dot on its corner, and a smoother coin banner."
 }
