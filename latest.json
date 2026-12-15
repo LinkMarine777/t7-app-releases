@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "version": "0.4.6",
-  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.6.apk",
-  "notes": "The intro is now the approved one, step by step: the same seven screens, the gecko (or a small light on the T7 skin) walking you to each part, and little geckos running the brain's links. It shows once more for everyone."
+  "versionCode": 11,
+  "version": "0.4.7",
+  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.7.apk",
+  "notes": "Updating is safer: the update bar checks the download is complete before installing (a cut-off download caused \"There was a problem parsing the package\")."
 }
