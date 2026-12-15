@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "version": "0.4.3",
-  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.3.apk",
-  "notes": "A new coin header: the pair after the ticker, where it launched (or its issuer), the reward kind, its links, 5m / 1h / 6h / 24h chips and eight numbers (tap the pair to open it). Paper leverage on any coin. Similar coins and what holders also hold under every coin page. Home tiles two to a row. A new, calmer intro: seven steps, a small light guides you on the T7 skin, the gecko on the gecko skin."
+  "versionCode": 8,
+  "version": "0.4.4",
+  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.4.apk",
+  "notes": "The new intro now shows once for everyone who updates (it was skipped if you had seen the old one)."
 }
