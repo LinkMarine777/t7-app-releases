@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "version": "0.4.5",
-  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.5.apk",
-  "notes": "The intro now looks the way it was approved: each step shows the app in a card with the words under it, and Back / Next at the bottom. It shows once more for everyone."
+  "versionCode": 10,
+  "version": "0.4.6",
+  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.6.apk",
+  "notes": "The intro is now the approved one, step by step: the same seven screens, the gecko (or a small light on the T7 skin) walking you to each part, and little geckos running the brain's links. It shows once more for everyone."
 }
