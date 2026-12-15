@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "version": "0.4.7",
-  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.7.apk",
-  "notes": "Updating is safer: the update bar checks the download is complete before installing (a cut-off download caused \"There was a problem parsing the package\")."
+  "versionCode": 12,
+  "version": "0.4.8",
+  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.8.apk",
+  "notes": "Paper leverage on every coin: coins with no perp market go up to 3x once they have traded a week with real volume (else it says why). Lendr's USDC offers in LEND, search leaves out scams and dust, the brain's coin names fit."
 }
