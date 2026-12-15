@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "version": "0.4.4",
-  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.4.apk",
-  "notes": "The new intro now shows once for everyone who updates (it was skipped if you had seen the old one)."
+  "versionCode": 9,
+  "version": "0.4.5",
+  "url": "https://github.com/LinkMarine777/t7-app-releases/raw/main/terminal7-0.4.5.apk",
+  "notes": "The intro now looks the way it was approved: each step shows the app in a card with the words under it, and Back / Next at the bottom. It shows once more for everyone."
 }
